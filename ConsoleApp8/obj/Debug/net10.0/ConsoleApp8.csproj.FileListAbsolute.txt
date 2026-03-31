@@ -1,0 +1,4 @@
+C:\Users\xdchs\source\repos\ConsoleApp8\ConsoleApp8\obj\Debug\net10.0\ConsoleApp8.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\xdchs\source\repos\ConsoleApp8\ConsoleApp8\obj\Debug\net10.0\ConsoleApp8.AssemblyInfoInputs.cache
+C:\Users\xdchs\source\repos\ConsoleApp8\ConsoleApp8\obj\Debug\net10.0\ConsoleApp8.AssemblyInfo.cs
+C:\Users\xdchs\source\repos\ConsoleApp8\ConsoleApp8\obj\Debug\net10.0\ConsoleApp8.csproj.CoreCompileInputs.cache
